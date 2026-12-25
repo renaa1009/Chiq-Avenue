@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chiq Avenue | Cozy Dress Boutique</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        body {
+            line-height: 1.6;
+            color: #444;
+            background-color: #fff8fa;
+        }
+        header {
+            background: #ffb6c1;
+            color: #552030;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+        nav a {
+            color: #552030;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 500;
+        }
+        nav a:hover {
+            color: #ff69b4;
+        }
+        .hero {
+            background: linear-gradient(rgba(255, 182, 193, 0.65), rgba(255, 182, 193, 0.65)), url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d');
+            background-size: cover;
+            background-position: center;
+            color: #441f2b;
+            text-align: center;
+            padding: 130px 20px;
+        }
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 22px;
+            margin-bottom: 35px;
+        }
+        .btn {
+            background: #ff69b4;
+            color: white;
+            padding: 15px 32px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+        .container {
+            padding: 70px 5%;
+        }
+        h2 {
+            text-align: center;
+            font-size: 34px;
+            margin-bottom: 45px;
+            color: #c74b7b;
+        }
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .service-card {
+            background: white;
+            padding: 32px;
+            text-align: center;
+            border-radius: 16px;
+            box-shadow: 0 4px 14px rgba(255, 105, 180, 0.15);
+        }
+        .service-card h3 {
+            margin: 16px 0;
+            color: #c74b7b;
+        }
+        .contact {
+            background: #ffb6c1;
+            color: #441f2b;
+            text-align: center;
+        }
+        footer {
+            background: #ff8fab;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h3>🌸 CHIQ AVENUE</h3>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#styles">Our Styles</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Welcome to Chiq Avenue</h1>
+        <p>Your cozy dress boutique featuring handpicked styles for everyday wear and special occasions.</p>
+        <a href="#contact" class="btn">Shop With Us</a>
+    </section>
+
+    <section class="container" id="about">
+        <h2>About Chiq Avenue</h2>
+        <p style="max-width:900px; margin:0 auto; text-align:center; font-size:18px;">
+            Here at Chiq Avenue, we carefully handpick beautiful, comfortable dresses just for you!
+            Whether you’re looking for simple everyday outfits or stunning pieces for your special moments,
+            we’ve got you covered with lots of love and style. 💖
+        </p>
+    </section>
+
+    <section class="container" id="styles">
+        <h2>Our Handpicked Styles</h2>
+        <div class="services">
+            <div class="service-card">
+                <h3>👗 Everyday Wear</h3>
+                <p>Light, comfy, and lovely dresses perfect for your daily adventures!</p>
+            </div>
+            <div class="service-card">
+                <h3>✨ Special Occasions</h3>
+                <p>Elegant, eye‑catching styles for birthdays, dates, weddings, and more!</p>
+            </div>
+            <div class="service-card">
+                <h3>💐 Curated Collections</h3>
+                <p>New handpicked arrivals every season just for our lovely customers!</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>📧 Email: palmasheralou1993@gmail.com</p>
+        <p>📱 Phone: +639488016023</p>
+        <p style="margin-top:15px;">We’d love to help you find your perfect dress! 💖</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Chiq Avenue. All Rights Reserved. 🌸</p>
+    </footer>
+</body>
+</html>
